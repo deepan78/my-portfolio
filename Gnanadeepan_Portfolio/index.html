@@ -1,0 +1,1321 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of GnanaDeepan M S — Data Analytics, AI and Generative AI projects.">
+    <meta name="theme-color" content="#0f172a">
+
+    <title>GNANADEEPAN M S | Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Resume section */
+        .resume-section {
+            background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 55%, #ecfeff 100%);
+        }
+
+        .resume-panel {
+            width: min(100%, 850px);
+            margin: 28px auto 0;
+            padding: clamp(20px, 4vw, 32px);
+            border: 1px solid #dbeafe;
+            border-radius: 20px;
+            background: #ffffff;
+            box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+        }
+
+        .resume-file-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .resume-file-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            min-width: 0;
+        }
+
+        .resume-file-icon {
+            width: 52px;
+            height: 52px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            border-radius: 14px;
+            background: #eff6ff;
+            color: #0284c7;
+            font-size: 25px;
+        }
+
+        .resume-file-name {
+            margin: 0 0 5px;
+            color: #0f172a;
+            font-size: 16px;
+            font-weight: 700;
+            overflow-wrap: anywhere;
+        }
+
+        .resume-file-type {
+            margin: 0;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .resume-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .resume-action {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 11px 18px;
+            border: 1px solid #0284c7;
+            border-radius: 10px;
+            background: #0284c7;
+            color: #ffffff;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform .2s ease, background .2s ease;
+        }
+
+        .resume-action:hover {
+            transform: translateY(-2px);
+            background: #0369a1;
+        }
+
+        .resume-action.secondary {
+            background: #ffffff;
+            color: #0369a1;
+        }
+
+        .resume-action.secondary:hover {
+            background: #eff6ff;
+        }
+
+        .resume-empty {
+            margin: 0;
+            padding: 24px;
+            border: 1px dashed #94a3b8;
+            border-radius: 14px;
+            color: #475569;
+            text-align: center;
+            background: #f8fafc;
+        }
+
+        .form-honeypot {
+            position: absolute;
+            left: -9999px;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+
+        @media (max-width: 640px) {
+            .resume-file-row {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .resume-actions,
+            .resume-action {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="admin/" class="admin-login-link">⚙ Admin Login</a>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">GNANADEEPAN</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section id="home">
+            <div class="hero-content">
+
+                <div class="hero-text">
+                    <p class="hero-eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                    <h1 id="public-name">Loading...</h1>
+
+                    <h2 id="public-title">Welcome to My Portfolio</h2>
+
+                    <p id="public-introduction">
+                        Loading personal information...
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="hero-button primary-button">
+                            Explore My Projects
+                        </a>
+
+                        <a href="#contact" class="hero-button secondary-button">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="assets/profile.jpg.jpeg"
+                        alt="GnanaDeepan M S"
+                        id="public-profile-image"
+                        fetchpriority="high"
+                    />
+                    <span class="image-placeholder">Add your profile photo</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p id="public-biography">Loading biography...</p>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <h2>My Skills</h2>
+            <div id="public-skills">
+                <p>Loading skills...</p>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience">
+            <h2>Professional Experience</h2>
+            <p class="section-description">
+                My professional experience, internships and practical industry exposure.
+            </p>
+            <div id="public-experience" class="experience-grid">
+                <p>Loading experience...</p>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education">
+            <h2>Education</h2>
+            <p class="section-description">
+                My academic background and educational journey.
+            </p>
+            <div id="public-education" class="education-grid">
+                <p>Loading education...</p>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <p class="section-description">
+                A selection of projects demonstrating my skills and practical experience.
+            </p>
+            <div id="public-projects" class="projects-grid">
+                <p>Loading projects...</p>
+            </div>
+        </section>
+
+        <!-- RESUME -->
+        <section id="resume" class="resume-section">
+            <h2>My Resume</h2>
+
+            <p class="section-description">
+                View my latest professional resume or download a copy.
+            </p>
+
+            <div class="resume-panel">
+
+                <p id="public-resume-empty" class="resume-empty">
+                    My resume is not currently available. Please check back later.
+                </p>
+
+                <div id="public-resume-content" hidden>
+
+                    <div class="resume-file-row">
+
+                        <div class="resume-file-info">
+                            <div class="resume-file-icon" aria-hidden="true">
+                                PDF
+                            </div>
+
+                            <div>
+                                <p
+                                    class="resume-file-name"
+                                    id="public-resume-filename"
+                                >
+                                    Resume.pdf
+                                </p>
+
+                                <p class="resume-file-type">
+                                    Professional Resume · PDF Document
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="resume-actions">
+
+                            <a
+                                id="public-resume-open"
+                                class="resume-action secondary"
+                                href="#"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Open Resume ↗
+                            </a>
+
+                            <a
+                                id="public-resume-download"
+                                class="resume-action"
+                                href="#"
+                                download
+                            >
+                                Download Resume ↓
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section">
+
+            <h2>Let's Connect</h2>
+
+            <p class="section-description">
+                Have an opportunity, project idea, or question?
+                Feel free to get in touch.
+            </p>
+
+            <div class="contact-details">
+
+                <a href="tel:+917845576183" class="contact-card">
+                    <span class="contact-icon">☎</span>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+91 78455 76183</p>
+                    </div>
+                </a>
+
+                <a href="mailto:gnanadeepan78official@gmail.com" class="contact-card">
+                    <span class="contact-icon">✉</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>gnanadeepan78official@gmail.com</p>
+                    </div>
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/gnanadeepanMS"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-card"
+                >
+                    <span class="contact-icon">in</span>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/gnanadeepanMS</p>
+                    </div>
+                </a>
+
+                <a
+                    href="https://github.com/deepan78"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-card"
+                >
+                    <span class="contact-icon">⌘</span>
+                    <div>
+                        <h3>GitHub</h3>
+                        <p>github.com/deepan78</p>
+                    </div>
+                </a>
+
+            </div>
+
+            <!-- VISITOR MESSAGE FORM -->
+            <div class="visitor-message">
+
+                <div class="message-heading">
+                    <h3>Send Me a Message</h3>
+                    <p>Have something to discuss? Send me a message below.</p>
+                </div>
+
+                <form id="visitor-message-form">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="visitor-name">Your Name</label>
+                            <input
+                                type="text"
+                                id="visitor-name"
+                                name="name"
+                                placeholder="Enter your name"
+                                minlength="2"
+                                maxlength="80"
+                                autocomplete="name"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="visitor-email">Your Email</label>
+                            <input
+                                type="email"
+                                id="visitor-email"
+                                name="email"
+                                placeholder="Enter your email"
+                                maxlength="120"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="visitor-message">Your Message</label>
+                        <textarea
+                            id="visitor-message"
+                            name="message"
+                            rows="6"
+                            placeholder="Write your message here..."
+                            minlength="10"
+                            maxlength="3000"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="form-honeypot" aria-hidden="true">
+                        <label for="website">Leave this field empty</label>
+                        <input
+                            type="text"
+                            id="website"
+                            name="website"
+                            tabindex="-1"
+                            autocomplete="off"
+                        >
+                    </div>
+
+                    <button
+                        type="submit"
+                        id="visitor-submit-button"
+                        class="submit-button"
+                    >
+                        Send Message →
+                    </button>
+
+                    <p
+                        id="visitor-form-status"
+                        class="form-status"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span id="footer-year">2026</span> GNANADEEPAN M S. All Rights Reserved.</p>
+        <a href="#home" class="back-to-top">Back to Top ↑</a>
+    </footer>
+
+    <!-- EMAILJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- SUPABASE AND PUBLIC WEBSITE -->
+    <script type="module">
+
+        import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+
+        import {
+            SUPABASE_URL,
+            SUPABASE_PUBLISHABLE_KEY
+        } from "./js/supabase-config.js";
+
+        const supabase = createClient(
+            SUPABASE_URL,
+            SUPABASE_PUBLISHABLE_KEY
+        );
+
+        // =====================================
+        // PROFILE IMAGE
+        // =====================================
+
+        const LOCAL_PROFILE_IMAGE = "assets/profile.jpg.jpeg";
+
+        const profileImageElement =
+            document.getElementById("public-profile-image");
+
+        function isSafePublicUrl(value) {
+            if (typeof value !== "string" || !value.trim()) return false;
+
+            try {
+                const parsed = new URL(value);
+                return parsed.protocol === "https:" || parsed.protocol === "http:";
+            } catch {
+                return false;
+            }
+        }
+
+        function setPublicProfileImage(imageUrl) {
+            if (!profileImageElement) return;
+
+            profileImageElement.dataset.fallbackAttempted = "false";
+
+            profileImageElement.src = isSafePublicUrl(imageUrl)
+                ? imageUrl
+                : LOCAL_PROFILE_IMAGE;
+        }
+
+        if (profileImageElement) {
+
+            profileImageElement.addEventListener("error", () => {
+
+                const fallbackAlreadyUsed =
+                    profileImageElement.dataset.fallbackAttempted === "true";
+
+                if (!fallbackAlreadyUsed) {
+                    profileImageElement.dataset.fallbackAttempted = "true";
+                    profileImageElement.src = LOCAL_PROFILE_IMAGE;
+                } else {
+                    profileImageElement.style.display = "none";
+                }
+
+            });
+
+        }
+
+        // =====================================
+        // PERSONAL INFORMATION
+        // =====================================
+
+        async function loadPersonalInformation() {
+
+            const nameElement = document.getElementById("public-name");
+            const titleElement = document.getElementById("public-title");
+            const introductionElement = document.getElementById("public-introduction");
+            const biographyElement = document.getElementById("public-biography");
+
+            try {
+
+                const { data, error } = await supabase
+                    .from("site_content")
+                    .select("content")
+                    .eq("section_key", "personal")
+                    .eq("is_published", true)
+                    .maybeSingle();
+
+                if (error) throw error;
+
+                const content = data?.content || {};
+
+                nameElement.textContent =
+                    content.full_name || "Hello, I'm GNANADEEPAN M S";
+
+                titleElement.textContent =
+                    content.professional_title || "Welcome to My Portfolio";
+
+                introductionElement.textContent =
+                    content.introduction || "My professional introduction will be available soon.";
+
+                biographyElement.textContent =
+                    content.biography || "My biography will be available soon.";
+
+                setPublicProfileImage(
+                    content.profile_image_url || LOCAL_PROFILE_IMAGE
+                );
+
+            } catch (error) {
+
+                console.error("Personal information loading error:", error);
+
+                nameElement.textContent = "Welcome to My Portfolio";
+                titleElement.textContent = "Portfolio";
+                introductionElement.textContent = "Unable to load personal information.";
+                biographyElement.textContent = "Please try again later.";
+
+                setPublicProfileImage(LOCAL_PROFILE_IMAGE);
+
+            }
+        }
+
+        // =====================================
+        // PUBLIC SKILLS
+        // =====================================
+
+        async function loadPublicSkills() {
+
+            const container = document.getElementById("public-skills");
+
+            try {
+
+                const { data, error } = await supabase
+                    .from("site_content")
+                    .select("content")
+                    .eq("section_key", "skills")
+                    .eq("is_published", true)
+                    .maybeSingle();
+
+                if (error) throw error;
+
+                container.replaceChildren();
+
+                const savedSkills = data?.content?.skills;
+
+                if (!Array.isArray(savedSkills) || savedSkills.length === 0) {
+                    container.textContent = "My skills will be available here soon.";
+                    return;
+                }
+
+                const groupedSkills = new Map();
+
+                savedSkills.forEach(skill => {
+
+                    if (
+                        !skill ||
+                        typeof skill.category !== "string" ||
+                        typeof skill.name !== "string" ||
+                        !skill.name.trim()
+                    ) return;
+
+                    if (!groupedSkills.has(skill.category)) {
+                        groupedSkills.set(skill.category, []);
+                    }
+
+                    groupedSkills.get(skill.category).push(skill.name);
+
+                });
+
+                groupedSkills.forEach((names, category) => {
+
+                    const categoryElement = document.createElement("div");
+                    categoryElement.className = "skill-category";
+
+                    const heading = document.createElement("h3");
+                    heading.textContent = category;
+
+                    const list = document.createElement("ul");
+
+                    names.forEach(name => {
+                        const item = document.createElement("li");
+                        item.textContent = name;
+                        list.appendChild(item);
+                    });
+
+                    categoryElement.append(heading, list);
+                    container.appendChild(categoryElement);
+
+                });
+
+                if (groupedSkills.size === 0) {
+                    container.textContent = "My skills will be available here soon.";
+                }
+
+            } catch (error) {
+
+                console.error("Public skills loading error:", error);
+                container.textContent = "Unable to load skills at the moment.";
+
+            }
+        }
+
+        // =====================================
+        // DATE FORMATTER
+        // =====================================
+
+        function formatDate(dateValue) {
+
+            if (!dateValue) return "";
+
+            const date = new Date(dateValue + "T00:00:00");
+
+            if (Number.isNaN(date.getTime())) return dateValue;
+
+            return new Intl.DateTimeFormat("en-IN", {
+                month: "short",
+                year: "numeric"
+            }).format(date);
+        }
+
+        // =====================================
+        // PUBLIC EXPERIENCE
+        // =====================================
+
+        async function loadPublicExperience() {
+
+            const container = document.getElementById("public-experience");
+
+            try {
+
+                const { data, error } = await supabase
+                    .from("experience")
+                    .select(`
+                        id,
+                        employment_type,
+                        organization,
+                        job_title,
+                        start_date,
+                        end_date,
+                        is_current,
+                        description,
+                        technologies,
+                        display_order,
+                        created_at
+                    `)
+                    .eq("is_published", true)
+                    .order("display_order", { ascending: true })
+                    .order("created_at", { ascending: true });
+
+                if (error) throw error;
+
+                container.replaceChildren();
+
+                if (!data || data.length === 0) {
+                    container.textContent = "My professional experience will be available here soon.";
+                    return;
+                }
+
+                data.forEach(record => {
+
+                    const card = document.createElement("article");
+                    card.className = "experience-card";
+
+                    const jobTitle = document.createElement("h3");
+                    jobTitle.textContent = record.job_title || "Professional Experience";
+
+                    const organization = document.createElement("p");
+                    organization.className = "experience-organization";
+                    organization.textContent = record.organization || "";
+
+                    const meta = document.createElement("div");
+                    meta.className = "experience-meta";
+
+                    const employmentType = document.createElement("span");
+                    employmentType.className = "experience-type";
+                    employmentType.textContent = record.employment_type || "Experience";
+
+                    meta.appendChild(employmentType);
+
+                    const dates = document.createElement("p");
+                    dates.className = "experience-dates";
+
+                    const startDate = formatDate(record.start_date) || "Date not specified";
+                    const endDate = record.is_current
+                        ? "Present"
+                        : record.end_date
+                            ? formatDate(record.end_date)
+                            : "Not specified";
+
+                    dates.textContent = `${startDate} – ${endDate}`;
+
+                    card.append(jobTitle, organization, meta, dates);
+
+                    let descriptionText = "";
+
+                    if (typeof record.description === "string") {
+                        descriptionText = record.description;
+                    } else if (
+                        record.description &&
+                        typeof record.description.text === "string"
+                    ) {
+                        descriptionText = record.description.text;
+                    }
+
+                    if (descriptionText.trim()) {
+                        const description = document.createElement("p");
+                        description.className = "experience-description";
+                        description.textContent = descriptionText;
+                        card.appendChild(description);
+                    }
+
+                    if (Array.isArray(record.technologies)) {
+
+                        const technologyContainer = document.createElement("div");
+                        technologyContainer.className = "experience-technologies";
+
+                        record.technologies.forEach(technology => {
+
+                            if (typeof technology !== "string" || !technology.trim()) return;
+
+                            const tag = document.createElement("span");
+                            tag.textContent = technology;
+                            technologyContainer.appendChild(tag);
+
+                        });
+
+                        if (technologyContainer.children.length > 0) {
+                            card.appendChild(technologyContainer);
+                        }
+                    }
+
+                    container.appendChild(card);
+
+                });
+
+            } catch (error) {
+
+                console.error("Public experience loading error:", error);
+                container.textContent = "Unable to load experience details at the moment.";
+
+            }
+        }
+
+        // =====================================
+        // PUBLIC EDUCATION
+        // =====================================
+
+        async function loadPublicEducation() {
+
+            const container = document.getElementById("public-education");
+
+            try {
+
+                const { data, error } = await supabase
+                    .from("education")
+                    .select(`
+                        id,
+                        qualification,
+                        institution,
+                        start_date,
+                        end_date,
+                        description,
+                        display_order,
+                        created_at
+                    `)
+                    .eq("is_published", true)
+                    .order("display_order", { ascending: true })
+                    .order("created_at", { ascending: true });
+
+                if (error) throw error;
+
+                container.replaceChildren();
+
+                if (!data || data.length === 0) {
+                    container.textContent = "My educational details will be available here soon.";
+                    return;
+                }
+
+                data.forEach(record => {
+
+                    const card = document.createElement("article");
+                    card.className = "education-card";
+
+                    const qualification = document.createElement("h3");
+                    qualification.textContent = record.qualification || "Qualification";
+
+                    const institution = document.createElement("h4");
+                    institution.textContent = record.institution || "";
+
+                    const dates = document.createElement("p");
+                    dates.className = "education-dates";
+
+                    const startDate = formatDate(record.start_date) || "Not specified";
+                    const endDate = record.end_date ? formatDate(record.end_date) : "Present";
+
+                    dates.textContent = `${startDate} – ${endDate}`;
+
+                    card.append(qualification, institution, dates);
+
+                    if (
+                        typeof record.description === "string" &&
+                        record.description.trim()
+                    ) {
+                        const description = document.createElement("p");
+                        description.className = "education-description";
+                        description.textContent = record.description;
+                        card.appendChild(description);
+                    }
+
+                    container.appendChild(card);
+
+                });
+
+            } catch (error) {
+
+                console.error("Public education loading error:", error);
+                container.textContent = "Unable to load education details at the moment.";
+
+            }
+        }
+
+        // =====================================
+        // PROJECT HELPERS
+        // =====================================
+
+        const categoryNames = {
+            "generative-ai": "Generative AI",
+            "data-analytics": "Data Analytics & BI",
+            "ai-ml": "AI / Machine Learning",
+            "applications": "Applications & Experiments"
+        };
+
+        function createExternalLink(url, label) {
+
+            if (!url || typeof url !== "string") return null;
+
+            try {
+
+                const parsed = new URL(url);
+
+                if (
+                    parsed.protocol !== "https:" &&
+                    parsed.protocol !== "http:"
+                ) return null;
+
+                const link = document.createElement("a");
+                link.href = parsed.href;
+                link.textContent = label;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+
+                return link;
+
+            } catch {
+                return null;
+            }
+        }
+
+        // =====================================
+        // PUBLIC PROJECTS
+        // =====================================
+
+        async function loadPublicProjects() {
+
+            const container = document.getElementById("public-projects");
+
+            try {
+
+                const { data, error } = await supabase
+                    .from("projects")
+                    .select(`
+                        id,
+                        title,
+                        category,
+                        summary,
+                        details,
+                        technologies,
+                        repo_url,
+                        demo_url,
+                        image_url,
+                        display_order,
+                        created_at
+                    `)
+                    .eq("is_published", true)
+                    .order("display_order", { ascending: true })
+                    .order("created_at", { ascending: true });
+
+                if (error) throw error;
+
+                container.replaceChildren();
+
+                if (!data || data.length === 0) {
+                    container.textContent = "Projects will be showcased here soon.";
+                    return;
+                }
+
+                data.forEach(project => {
+
+                    const card = document.createElement("article");
+                    card.className = "project-card";
+
+                    if (project.image_url) {
+
+                        const imageLink = createExternalLink(project.image_url, "");
+
+                        if (imageLink) {
+
+                            const image = document.createElement("img");
+                            image.src = imageLink.href;
+                            image.alt = project.title || "Project image";
+                            image.loading = "lazy";
+
+                            image.addEventListener("error", () => image.remove());
+
+                            card.appendChild(image);
+                        }
+                    }
+
+                    const content = document.createElement("div");
+                    content.className = "project-card-content";
+
+                    const category = document.createElement("span");
+                    category.className = "project-category";
+                    category.textContent =
+                        categoryNames[project.category] ||
+                        project.category ||
+                        "Project";
+
+                    const title = document.createElement("h3");
+                    title.textContent = project.title || "Untitled Project";
+
+                    const summary = document.createElement("p");
+                    summary.className = "project-summary";
+                    summary.textContent = project.summary || "";
+
+                    content.append(category, title, summary);
+
+                    if (
+                        Array.isArray(project.technologies) &&
+                        project.technologies.length > 0
+                    ) {
+
+                        const technologyContainer = document.createElement("div");
+                        technologyContainer.className = "project-technologies";
+
+                        project.technologies.forEach(technology => {
+
+                            if (typeof technology !== "string") return;
+
+                            const tag = document.createElement("span");
+                            tag.textContent = technology;
+                            technologyContainer.appendChild(tag);
+
+                        });
+
+                        content.appendChild(technologyContainer);
+                    }
+
+                    const description =
+                        typeof project.details === "string"
+                            ? project.details
+                            : project.details?.description || "";
+
+                    if (description.trim()) {
+
+                        const details = document.createElement("details");
+                        details.className = "project-details";
+
+                        const summaryElement = document.createElement("summary");
+                        summaryElement.textContent = "View Project Details";
+
+                        const descriptionElement = document.createElement("p");
+                        descriptionElement.textContent = description;
+
+                        details.append(summaryElement, descriptionElement);
+                        content.appendChild(details);
+                    }
+
+                    const links = document.createElement("div");
+                    links.className = "project-links";
+
+                    const githubLink = createExternalLink(project.repo_url, "View on GitHub ↗");
+                    const demoLink = createExternalLink(project.demo_url, "Live Demo ↗");
+
+                    if (githubLink) {
+                        githubLink.classList.add("github-button");
+                        links.appendChild(githubLink);
+                    }
+
+                    if (demoLink) {
+                        demoLink.classList.add("demo-button");
+                        links.appendChild(demoLink);
+                    }
+
+                    if (links.children.length > 0) {
+                        content.appendChild(links);
+                    }
+
+                    card.appendChild(content);
+                    container.appendChild(card);
+
+                });
+
+            } catch (error) {
+
+                console.error("Public projects loading error:", error);
+                container.textContent = "Unable to load projects at the moment.";
+
+            }
+        }
+
+        // =====================================
+        // PUBLIC RESUME
+        // =====================================
+
+        async function loadPublicResume() {
+
+            const emptyMessage =
+                document.getElementById("public-resume-empty");
+
+            const resumeContent =
+                document.getElementById("public-resume-content");
+
+            const fileNameElement =
+                document.getElementById("public-resume-filename");
+
+            const openLink =
+                document.getElementById("public-resume-open");
+
+            const downloadLink =
+                document.getElementById("public-resume-download");
+
+            try {
+
+                const { data, error } = await supabase
+                    .from("site_content")
+                    .select("content")
+                    .eq("section_key", "resume")
+                    .eq("is_published", true)
+                    .maybeSingle();
+
+                if (error) throw error;
+
+                const resume = data?.content || {};
+
+                const resumeUrl = isSafePublicUrl(resume.url)
+                    ? resume.url
+                    : null;
+
+                if (!resumeUrl) {
+                    emptyMessage.hidden = false;
+                    resumeContent.hidden = true;
+                    return;
+                }
+
+                const fileName =
+                    typeof resume.file_name === "string" &&
+                    resume.file_name.trim()
+                        ? resume.file_name.trim()
+                        : "Resume.pdf";
+
+                fileNameElement.textContent = fileName;
+
+                // Opens the PDF only when the visitor clicks this link.
+                openLink.href = resumeUrl;
+
+                // Download PDF.
+                downloadLink.href = resumeUrl;
+                downloadLink.setAttribute("download", fileName);
+
+                downloadLink.addEventListener("click", async event => {
+
+                    event.preventDefault();
+
+                    try {
+
+                        const response = await fetch(resumeUrl);
+
+                        if (!response.ok) {
+                            throw new Error("Resume download failed.");
+                        }
+
+                        const pdfBlob = await response.blob();
+
+                        const temporaryUrl = URL.createObjectURL(pdfBlob);
+
+                        const temporaryLink = document.createElement("a");
+
+                        temporaryLink.href = temporaryUrl;
+                        temporaryLink.download = fileName;
+
+                        document.body.appendChild(temporaryLink);
+
+                        temporaryLink.click();
+
+                        temporaryLink.remove();
+
+                        setTimeout(() => URL.revokeObjectURL(temporaryUrl), 1000);
+
+                    } catch (downloadError) {
+
+                        console.error("Resume download error:", downloadError);
+
+                        // Fallback if browser blocks cross-origin downloading.
+                        window.open(
+                            resumeUrl,
+                            "_blank",
+                            "noopener,noreferrer"
+                        );
+
+                    }
+
+                });
+
+                emptyMessage.hidden = true;
+                resumeContent.hidden = false;
+
+            } catch (error) {
+
+                console.error("Public resume loading error:", error);
+
+                emptyMessage.textContent =
+                    "Unable to load the resume right now. Please try again later.";
+
+                emptyMessage.hidden = false;
+                resumeContent.hidden = true;
+
+            }
+        }
+
+        // =====================================
+        // INITIALIZE WEBSITE
+        // =====================================
+
+        async function initializeWebsite() {
+
+            await Promise.all([
+                loadPersonalInformation(),
+                loadPublicSkills(),
+                loadPublicExperience(),
+                loadPublicEducation(),
+                loadPublicProjects(),
+                loadPublicResume()
+            ]);
+
+        }
+
+        initializeWebsite();
+
+    </script>
+
+    <!-- VISITOR MESSAGE FORM -->
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const form = document.getElementById("visitor-message-form");
+
+            if (!form) return;
+
+            const submitButton =
+                document.getElementById("visitor-submit-button");
+
+            const statusMessage =
+                document.getElementById("visitor-form-status");
+
+            const EMAILJS_PUBLIC_KEY = "YOUR_PUBLIC_KEY";
+            const EMAILJS_SERVICE_ID = "YOUR_SERVICE_ID";
+            const EMAILJS_TEMPLATE_ID = "YOUR_TEMPLATE_ID";
+
+            function showStatus(message, type) {
+                statusMessage.textContent = message;
+                statusMessage.className = "form-status " + type;
+            }
+
+            form.addEventListener("submit", async function (event) {
+
+                event.preventDefault();
+
+                const websiteField = document.getElementById("website");
+
+                if (websiteField && websiteField.value.trim() !== "") {
+                    return;
+                }
+
+                if (
+                    EMAILJS_PUBLIC_KEY === "YOUR_PUBLIC_KEY" ||
+                    EMAILJS_SERVICE_ID === "YOUR_SERVICE_ID" ||
+                    EMAILJS_TEMPLATE_ID === "YOUR_TEMPLATE_ID"
+                ) {
+
+                    showStatus(
+                        "The message service has not been configured yet. Please contact me by email.",
+                        "error"
+                    );
+
+                    return;
+                }
+
+                if (!form.reportValidity()) return;
+
+                if (!window.emailjs) {
+                    showStatus(
+                        "The message service could not be loaded. Please try again later.",
+                        "error"
+                    );
+                    return;
+                }
+
+                submitButton.disabled = true;
+                submitButton.textContent = "Sending...";
+
+                showStatus("Sending your message...", "");
+
+                try {
+
+                    await window.emailjs.sendForm(
+                        EMAILJS_SERVICE_ID,
+                        EMAILJS_TEMPLATE_ID,
+                        form,
+                        {
+                            publicKey: EMAILJS_PUBLIC_KEY
+                        }
+                    );
+
+                    showStatus(
+                        "Your message was sent successfully. Thank you!",
+                        "success"
+                    );
+
+                    form.reset();
+
+                } catch (error) {
+
+                    console.error("Email sending error:", error);
+
+                    showStatus(
+                        "Unable to send your message. Please try again or email me directly.",
+                        "error"
+                    );
+
+                } finally {
+
+                    submitButton.disabled = false;
+                    submitButton.textContent = "Send Message →";
+
+                }
+
+            });
+
+        });
+
+        // Footer year
+        document.getElementById("footer-year").textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>

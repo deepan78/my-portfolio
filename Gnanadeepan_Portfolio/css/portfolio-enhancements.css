@@ -1,0 +1,361 @@
+
+/* =========================================================
+   PORTFOLIO ENHANCEMENTS
+   File: css/portfolio-enhancements.css
+   Purpose: Additional styles for dynamic portfolio sections
+   ========================================================= */
+
+/* ---------- Global enhancements ---------- */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    font: inherit;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* ---------- Theme toggle ---------- */
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 42px;
+    min-height: 42px;
+    padding: 9px 13px;
+    border: 1px solid var(--border-color, #d8dce5);
+    border-radius: 30px;
+    background: var(--card-background, #ffffff);
+    color: var(--text-color, #222222);
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease,
+                border-color 0.25s ease, transform 0.25s ease;
+}
+
+.theme-toggle:hover {
+    transform: translateY(-2px);
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid var(--accent-color, #6366f1);
+    outline-offset: 3px;
+}
+
+/* ---------- Profile image ---------- */
+
+#public-profile-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.profile-image-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    color: var(--muted-text, #777777);
+    background: var(--card-background, #f3f4f6);
+}
+
+/* ---------- Dynamic contact details ---------- */
+
+#public-contact-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.contact-detail-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    min-width: 0;
+    padding: 18px;
+    border: 1px solid var(--border-color, #e5e7eb);
+    border-radius: 14px;
+    background: var(--card-background, #ffffff);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-detail-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+}
+
+.contact-detail-icon {
+    display: flex;
+    flex: 0 0 38px;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: var(--accent-light, #eef2ff);
+    color: var(--accent-color, #4f46e5);
+    font-size: 17px;
+}
+
+.contact-detail-content {
+    min-width: 0;
+}
+
+.contact-detail-label {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--muted-text, #777777);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.contact-detail-value {
+    display: inline-block;
+    max-width: 100%;
+    color: var(--text-color, #222222);
+    font-size: 14px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.contact-detail-value:hover {
+    color: var(--accent-color, #4f46e5);
+}
+
+/* ---------- Certifications ---------- */
+
+#public-certifications {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.certification-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 22px;
+    border: 1px solid var(--border-color, #e5e7eb);
+    border-radius: 16px;
+    background: var(--card-background, #ffffff);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.certification-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.07);
+}
+
+.certification-card h3 {
+    margin: 0;
+    color: var(--heading-color, #171717);
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.certification-issuer {
+    margin: 0;
+    color: var(--accent-color, #4f46e5);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.certification-date,
+.certification-description {
+    margin: 0;
+    color: var(--muted-text, #777777);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.certification-credential-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    align-self: flex-start;
+    margin-top: auto;
+    color: var(--accent-color, #4f46e5);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.certification-credential-link:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Resume section ---------- */
+
+#public-resume-preview {
+    width: 100%;
+    min-height: 500px;
+    margin-top: 20px;
+    border: 1px solid var(--border-color, #e5e7eb);
+    border-radius: 12px;
+    background: var(--card-background, #ffffff);
+}
+
+.resume-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.resume-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 11px 20px;
+    border: 1px solid var(--accent-color, #4f46e5);
+    border-radius: 8px;
+    background: var(--accent-color, #4f46e5);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.resume-button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.resume-button.secondary {
+    background: transparent;
+    color: var(--accent-color, #4f46e5);
+}
+
+/* ---------- Visitor form feedback ---------- */
+
+#visitor-form-status {
+    min-height: 22px;
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#visitor-form-status.success {
+    color: #16803c;
+}
+
+#visitor-form-status.error {
+    color: #dc2626;
+}
+
+#visitor-form-status.info {
+    color: var(--muted-text, #777777);
+}
+
+/* ---------- Empty states ---------- */
+
+.portfolio-empty-state {
+    grid-column: 1 / -1;
+    padding: 25px;
+    border: 1px dashed var(--border-color, #d1d5db);
+    border-radius: 12px;
+    color: var(--muted-text, #777777);
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* ---------- Dark theme ---------- */
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --card-background: #171923;
+    --text-color: #e5e7eb;
+    --heading-color: #f9fafb;
+    --muted-text: #a1a1aa;
+    --border-color: #343746;
+    --accent-light: #282b4a;
+}
+
+[data-theme="dark"] .contact-detail-card,
+[data-theme="dark"] .certification-card,
+[data-theme="dark"] #public-resume-preview,
+[data-theme="dark"] .theme-toggle {
+    background: var(--card-background);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .certification-card h3,
+[data-theme="dark"] .contact-detail-value {
+    color: var(--heading-color);
+}
+
+[data-theme="dark"] .contact-detail-icon {
+    background: var(--accent-light);
+}
+
+[data-theme="dark"] .portfolio-empty-state {
+    border-color: var(--border-color);
+    color: var(--muted-text);
+}
+
+/* ---------- Responsive layout ---------- */
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 70px;
+    }
+
+    #public-contact-details,
+    #public-certifications {
+        grid-template-columns: 1fr;
+    }
+
+    #public-resume-preview {
+        min-height: 380px;
+    }
+
+    .resume-actions {
+        flex-direction: column;
+    }
+
+    .resume-button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

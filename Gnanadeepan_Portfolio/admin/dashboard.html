@@ -1,0 +1,819 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Portfolio Admin Dashboard | GNANADEEPAN M S</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body">
+
+<div class="dashboard-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="dashboard-sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-mark">G</div>
+      <div>
+        <strong>PORTFOLIO</strong>
+        <span>ADMIN PANEL</span>
+      </div>
+    </div>
+
+    <div class="sidebar-profile">
+      <div class="sidebar-avatar">G</div>
+      <div>
+        <strong>GNANADEEPAN M S</strong>
+        <span>Administrator</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-navigation" aria-label="Dashboard navigation">
+      <span class="nav-heading">MAIN MENU</span>
+
+      <a href="#overview" class="sidebar-link active" data-section="overview">
+        <span class="nav-icon">▦</span> Overview
+      </a>
+      <a href="#personal" class="sidebar-link" data-section="personal">
+        <span class="nav-icon">◉</span> Personal Profile
+      </a>
+      <a href="#skills" class="sidebar-link" data-section="skills">
+        <span class="nav-icon">✦</span> Skills
+      </a>
+      <a href="#projects" class="sidebar-link" data-section="projects">
+        <span class="nav-icon">▣</span> Projects
+      </a>
+      <a href="#education" class="sidebar-link" data-section="education">
+        <span class="nav-icon">▤</span> Education
+      </a>
+      <a href="#experience" class="sidebar-link" data-section="experience">
+        <span class="nav-icon">▥</span> Experience
+      </a>
+      <a href="#certifications" class="sidebar-link" data-section="certifications">
+        <span class="nav-icon">✧</span> Certifications
+      </a>
+
+      <span class="nav-heading">WEBSITE SETTINGS</span>
+
+      <a href="#contact" class="sidebar-link" data-section="contact">
+        <span class="nav-icon">✉</span> Contact Details
+      </a>
+      <a href="#resume" class="sidebar-link" data-section="resume">
+        <span class="nav-icon">▧</span> Resume Manager
+      </a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="../index.html" target="_blank" rel="noopener" class="sidebar-link">
+        <span class="nav-icon">↗</span> View Website
+      </a>
+      <button type="button" id="logout-button" class="sidebar-logout">
+        <span class="nav-icon">⇥</span> Logout
+      </button>
+      <p>Portfolio Admin · v2.0</p>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="dashboard-main">
+
+    <header class="dashboard-topbar">
+      <div>
+        <button type="button" id="mobile-sidebar-toggle" class="mobile-sidebar-toggle" aria-label="Toggle sidebar">☰</button>
+        <div>
+          <span class="topbar-eyebrow">MANAGEMENT CONSOLE</span>
+          <h1 id="current-page-title">Overview</h1>
+        </div>
+      </div>
+      <a href="../index.html" target="_blank" rel="noopener" class="view-site-button">
+        View website ↗
+      </a>
+    </header>
+
+    <div id="dashboard-message" class="dashboard-message" role="status" aria-live="polite"></div>
+
+    <!-- OVERVIEW -->
+    <section id="overview" class="dashboard-section active">
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">DASHBOARD</span>
+          <h2>Welcome back!</h2>
+          <p>Manage your portfolio content from one place.</p>
+        </div>
+      </div>
+
+      <div class="overview-stats-grid">
+        <article class="stat-card">
+          <span class="stat-label">Projects</span>
+          <strong id="stat-projects">—</strong>
+          <span class="stat-description" id="stat-projects-published">Loading...</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Experience</span>
+          <strong id="stat-experience">—</strong>
+          <span class="stat-description" id="stat-experience-published">Loading...</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Education</span>
+          <strong id="stat-education">—</strong>
+          <span class="stat-description" id="stat-education-published">Loading...</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Certifications</span>
+          <strong id="stat-certifications">—</strong>
+          <span class="stat-description" id="stat-certifications-published">Loading...</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Skills</span>
+          <strong id="stat-skills">—</strong>
+          <span class="stat-description">Saved skill entries</span>
+        </article>
+      </div>
+
+      <div class="overview-content-grid">
+        <article class="admin-panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Quick actions</h3>
+              <p>Go directly to a content section.</p>
+            </div>
+          </div>
+          <div class="quick-actions-grid">
+            <button type="button" class="quick-action" data-go="personal">
+              <span>◉</span><strong>Edit profile</strong><small>Name, bio and photo</small>
+            </button>
+            <button type="button" class="quick-action" data-go="projects">
+              <span>▣</span><strong>Manage projects</strong><small>Add or update projects</small>
+            </button>
+            <button type="button" class="quick-action" data-go="experience">
+              <span>▥</span><strong>Update experience</strong><small>Internships and roles</small>
+            </button>
+            <button type="button" class="quick-action" data-go="resume">
+              <span>▧</span><strong>Manage resume</strong><small>Upload your PDF</small>
+            </button>
+          </div>
+        </article>
+
+        <article class="admin-panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Publishing overview</h3>
+              <p>Check whether your sections are public.</p>
+            </div>
+          </div>
+          <div id="overview-publication-list" class="publication-list">
+            <p class="muted">Loading publication information...</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="admin-notice">
+        <strong>Important</strong>
+        <p>Changes saved as unpublished will remain in your admin dashboard and will not appear on your public portfolio until you publish them.</p>
+      </div>
+    </section>
+
+    <!-- PERSONAL PROFILE -->
+    <section id="personal" class="dashboard-section" hidden>
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">PROFILE SETTINGS</span>
+          <h2>Personal profile</h2>
+          <p>Manage the main information displayed on your portfolio homepage.</p>
+        </div>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Basic information</h3>
+            <p>Your name, professional title and introduction.</p>
+          </div>
+        </div>
+
+        <form id="personal-form" class="admin-form">
+          <div class="form-field">
+            <label for="full-name">Full name</label>
+            <input type="text" id="full-name" maxlength="150" required placeholder="Your full name">
+          </div>
+
+          <div class="form-field">
+            <label for="professional-title">Professional title</label>
+            <input type="text" id="professional-title" maxlength="200" placeholder="Aspiring Data Scientist | Data Analytics | AI">
+          </div>
+
+          <div class="form-field full-width">
+            <label for="introduction">Homepage introduction</label>
+            <textarea id="introduction" rows="3" maxlength="1000" placeholder="Write a short introduction for your homepage."></textarea>
+          </div>
+
+          <div class="form-field full-width">
+            <label for="biography">About me</label>
+            <textarea id="biography" rows="6" maxlength="5000" placeholder="Write your professional biography."></textarea>
+          </div>
+
+          <div class="form-actions full-width">
+            <button type="submit" id="save-personal-button" class="admin-button primary">Save profile</button>
+            <span id="personal-message" class="inline-message" role="status"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Profile photograph</h3>
+            <p>Upload a professional image for your portfolio homepage.</p>
+          </div>
+        </div>
+
+        <div class="upload-layout">
+          <div class="profile-image-preview">
+            <img id="profile-image-preview" alt="Profile photo preview" hidden>
+            <div id="profile-image-empty" class="image-empty-state">No image uploaded</div>
+          </div>
+
+          <div class="upload-controls">
+            <label for="profile-image-file">Choose profile image</label>
+            <input type="file" id="profile-image-file" accept="image/jpeg,image/png,image/webp">
+            <p class="field-help">Accepted formats: JPG, PNG and WebP. Maximum size: 5 MB.</p>
+            <div class="form-actions">
+              <button type="button" id="upload-profile-image-button" class="admin-button primary">Upload image</button>
+              <button type="button" id="remove-profile-image-button" class="admin-button danger-outline">Remove image</button>
+            </div>
+            <p id="profile-image-message" class="inline-message" role="status"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-panel">
+        <div>
+          <strong>Homepage profile visibility</strong>
+          <p>Publish or hide your personal profile information.</p>
+          <span id="personal-publish-status" class="publication-status">Checking status...</span>
+        </div>
+        <div>
+          <button type="button" id="toggle-personal-publish-button" class="admin-button primary">Toggle publication</button>
+          <p id="personal-publish-message" class="inline-message" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="dashboard-section" hidden>
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">TECHNICAL EXPERTISE</span>
+          <h2>Skills</h2>
+          <p>Add and organize the skills displayed on your public portfolio.</p>
+        </div>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Add a skill</h3>
+            <p>Select a category and enter a skill name.</p>
+          </div>
+        </div>
+
+        <form id="add-skill-form" class="admin-form compact-form">
+          <div class="form-field">
+            <label for="skill-category">Category</label>
+            <select id="skill-category" required>
+              <option value="">Select category</option>
+              <option value="Programming">Programming</option>
+              <option value="Data Analytics">Data Analytics</option>
+              <option value="AI & Machine Learning">AI & Machine Learning</option>
+              <option value="Generative AI">Generative AI</option>
+              <option value="Tools & Platforms">Tools & Platforms</option>
+              <option value="Soft Skills">Soft Skills</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="skill-name">Skill name</label>
+            <input type="text" id="skill-name" required maxlength="100" placeholder="e.g. Python">
+          </div>
+          <div class="form-actions full-width">
+            <button type="submit" class="admin-button primary">Add skill</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Your skills</h3>
+            <p>Edit or remove skills before saving.</p>
+          </div>
+        </div>
+
+        <div id="skills-list" class="admin-skill-list">
+          <p class="muted">Loading skills...</p>
+        </div>
+
+        <form id="skills-form">
+          <div class="form-actions">
+            <button type="submit" id="save-skills-button" class="admin-button primary">Save skills</button>
+            <span id="skills-message" class="inline-message" role="status"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="publication-panel">
+        <div>
+          <strong>Skills visibility</strong>
+          <p>Control whether the skills section appears publicly.</p>
+          <span id="skills-publish-status" class="publication-status">Checking status...</span>
+        </div>
+        <div>
+          <button type="button" id="toggle-skills-publish-button" class="admin-button primary">Toggle publication</button>
+          <p id="skills-publish-message" class="inline-message" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="dashboard-section" hidden>
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">PORTFOLIO WORK</span>
+          <h2>Projects</h2>
+          <p>Add, edit, publish and organize your completed projects.</p>
+        </div>
+        <span class="count-pill" id="project-count">0 projects</span>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3 id="project-form-heading">Add a new project</h3>
+            <p>Enter project details and relevant links.</p>
+          </div>
+        </div>
+
+        <form id="project-form" class="admin-form">
+          <input type="hidden" id="project-id">
+
+          <div class="form-field">
+            <label for="project-title">Project title *</label>
+            <input type="text" id="project-title" required maxlength="200">
+          </div>
+
+          <div class="form-field">
+            <label for="project-category">Project category *</label>
+            <select id="project-category" required>
+              <option value="">Select category</option>
+              <option value="generative-ai">GenAI</option>
+              <option value="data-analytics">Data Analytics</option>
+              <option value="ai-ml">AI / ML</option>
+              <option value="applications">General / Self-learning</option>
+            </select>
+          </div>
+
+          <div class="form-field full-width">
+            <label for="project-summary">Short summary *</label>
+            <textarea id="project-summary" rows="2" maxlength="500" required placeholder="A short description displayed on the project card."></textarea>
+          </div>
+
+          <div class="form-field full-width">
+            <label for="project-description">Full project description</label>
+            <textarea id="project-description" rows="5" maxlength="5000" placeholder="Explain the problem, implementation and outcome."></textarea>
+          </div>
+
+          <div class="form-field full-width">
+            <label for="project-technologies">Technologies</label>
+            <input type="text" id="project-technologies" placeholder="Python, SQL, Power BI">
+            <small class="field-help">Separate technologies with commas.</small>
+          </div>
+
+          <div class="form-field">
+            <label for="project-repo-url">GitHub repository URL</label>
+            <input type="url" id="project-repo-url" placeholder="https://github.com/username/project">
+          </div>
+
+          <div class="form-field">
+            <label for="project-demo-url">Live demo URL</label>
+            <input type="url" id="project-demo-url" placeholder="https://example.com">
+          </div>
+
+          <div class="form-field full-width">
+            <label for="project-image-url">Project image URL</label>
+            <input type="url" id="project-image-url" placeholder="https://example.com/project-image.png">
+            <small class="field-help">Use a publicly accessible image URL.</small>
+          </div>
+
+          <div class="form-field">
+            <label for="project-display-order">Display order</label>
+            <input type="number" id="project-display-order" min="0" value="0">
+            <small class="field-help">Lower numbers appear first.</small>
+          </div>
+
+          <div class="form-actions full-width">
+            <button type="submit" id="save-project-button" class="admin-button primary">Save project</button>
+            <button type="button" id="cancel-project-edit-button" class="admin-button secondary" hidden>Cancel editing</button>
+            <span id="project-message" class="inline-message" role="status"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Saved projects</h3>
+            <p>Edit, publish or delete a project.</p>
+          </div>
+        </div>
+        <div id="admin-project-list" class="admin-record-list">
+          <p class="muted">Loading projects...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="dashboard-section" hidden>
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">ACADEMIC DETAILS</span>
+          <h2>Education</h2>
+          <p>Manage your academic qualifications.</p>
+        </div>
+        <span class="count-pill" id="education-count">0 records</span>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3 id="education-form-heading">Add education</h3>
+            <p>Enter your qualification and institution details.</p>
+          </div>
+        </div>
+
+        <form id="education-form" class="admin-form">
+          <input type="hidden" id="education-id">
+
+          <div class="form-field">
+            <label for="education-qualification">Qualification *</label>
+            <input type="text" id="education-qualification" required maxlength="200">
+          </div>
+
+          <div class="form-field">
+            <label for="education-institution">Institution *</label>
+            <input type="text" id="education-institution" required maxlength="250">
+          </div>
+
+          <div class="form-field">
+            <label for="education-start-date">Start date</label>
+            <input type="date" id="education-start-date">
+          </div>
+
+          <div class="form-field">
+            <label for="education-end-date">End date</label>
+            <input type="date" id="education-end-date">
+          </div>
+
+          <div class="form-field full-width">
+            <label for="education-description">Description</label>
+            <textarea id="education-description" rows="4" maxlength="3000"></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="education-display-order">Display order</label>
+            <input type="number" id="education-display-order" min="0" value="0">
+          </div>
+
+          <div class="form-actions full-width">
+            <button type="submit" id="save-education-button" class="admin-button primary">Save education</button>
+            <button type="button" id="cancel-education-edit-button" class="admin-button secondary" hidden>Cancel editing</button>
+            <span id="education-message" class="inline-message" role="status"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Saved education records</h3>
+            <p>Manage your existing records.</p>
+          </div>
+        </div>
+        <div id="admin-education-list" class="admin-record-list">
+          <p class="muted">Loading education...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="dashboard-section" hidden>
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">PROFESSIONAL JOURNEY</span>
+          <h2>Experience</h2>
+          <p>Manage internships and professional experience.</p>
+        </div>
+        <span class="count-pill" id="experience-count">0 records</span>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3 id="experience-form-heading">Add experience</h3>
+            <p>Enter role, organization and work details.</p>
+          </div>
+        </div>
+
+        <form id="experience-form" class="admin-form">
+          <input type="hidden" id="experience-id">
+
+          <div class="form-field">
+            <label for="experience-job-title">Job title *</label>
+            <input type="text" id="experience-job-title" required maxlength="200">
+          </div>
+
+          <div class="form-field">
+            <label for="experience-organization">Organization *</label>
+            <input type="text" id="experience-organization" required maxlength="250">
+          </div>
+
+          <div class="form-field">
+            <label for="experience-employment-type">Employment type</label>
+            <select id="experience-employment-type">
+              <option value="internship">Internship</option>
+              <option value="full-time">Full-time</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="experience-start-date">Start date</label>
+            <input type="date" id="experience-start-date">
+          </div>
+
+          <div class="form-field">
+            <label for="experience-end-date">End date</label>
+            <input type="date" id="experience-end-date">
+          </div>
+
+          <div class="form-field checkbox-field">
+            <label>
+              <input type="checkbox" id="experience-is-current">
+              This is my current role
+            </label>
+          </div>
+
+          <div class="form-field full-width">
+            <label for="experience-description">Responsibilities and achievements</label>
+            <textarea id="experience-description" rows="5" maxlength="5000"></textarea>
+          </div>
+
+          <div class="form-field full-width">
+            <label for="experience-technologies">Tools and technologies</label>
+            <input type="text" id="experience-technologies" placeholder="Python, Excel, Power BI">
+            <small class="field-help">Separate items with commas.</small>
+          </div>
+
+          <div class="form-field">
+            <label for="experience-display-order">Display order</label>
+            <input type="number" id="experience-display-order" min="0" value="0">
+          </div>
+
+          <div class="form-actions full-width">
+            <button type="submit" id="save-experience-button" class="admin-button primary">Save experience</button>
+            <button type="button" id="cancel-experience-edit-button" class="admin-button secondary" hidden>Cancel editing</button>
+            <span id="experience-message" class="inline-message" role="status"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Saved experience</h3>
+            <p>Manage existing experience records.</p>
+          </div>
+        </div>
+        <div id="admin-experience-list" class="admin-record-list">
+          <p class="muted">Loading experience...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="dashboard-section" hidden>
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">ACHIEVEMENTS</span>
+          <h2>Certifications</h2>
+          <p>Manage certificates and credentials displayed on your portfolio.</p>
+        </div>
+        <span class="count-pill" id="certification-count">0 records</span>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3 id="certification-form-heading">Add certification</h3>
+            <p>Enter the certificate title, issuer and credential link.</p>
+          </div>
+        </div>
+
+        <form id="certification-form" class="admin-form">
+          <input type="hidden" id="certification-id">
+
+          <div class="form-field">
+            <label for="certification-title">Certificate title *</label>
+            <input type="text" id="certification-title" required maxlength="250">
+          </div>
+
+          <div class="form-field">
+            <label for="certification-issuer">Issuing organization</label>
+            <input type="text" id="certification-issuer" maxlength="250">
+          </div>
+
+          <div class="form-field">
+            <label for="certification-issue-date">Issue date</label>
+            <input type="date" id="certification-issue-date">
+          </div>
+
+          <div class="form-field">
+            <label for="certification-credential-url">Credential URL</label>
+            <input type="url" id="certification-credential-url" placeholder="https://example.com/credential">
+          </div>
+
+          <div class="form-field full-width">
+            <label for="certification-description">Description</label>
+            <textarea id="certification-description" rows="4" maxlength="3000"></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="certification-display-order">Display order</label>
+            <input type="number" id="certification-display-order" min="0" value="0">
+          </div>
+
+          <div class="form-actions full-width">
+            <button type="submit" id="save-certification-button" class="admin-button primary">Save certification</button>
+            <button type="button" id="cancel-certification-edit-button" class="admin-button secondary" hidden>Cancel editing</button>
+            <span id="certification-message" class="inline-message" role="status"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Saved certifications</h3>
+            <p>Edit, publish or delete a certification.</p>
+          </div>
+        </div>
+        <div id="admin-certification-list" class="admin-record-list">
+          <p class="muted">Loading certifications...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="dashboard-section" hidden>
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">GET IN TOUCH</span>
+          <h2>Contact details</h2>
+          <p>Update the contact information displayed on your public portfolio.</p>
+        </div>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Contact information</h3>
+            <p>Use accurate details so recruiters can reach you.</p>
+          </div>
+        </div>
+
+        <form id="contact-form" class="admin-form">
+          <div class="form-field">
+            <label for="contact-phone">Phone number</label>
+            <input type="tel" id="contact-phone" maxlength="40">
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email">Email address</label>
+            <input type="email" id="contact-email" maxlength="180">
+          </div>
+
+          <div class="form-field">
+            <label for="contact-linkedin">LinkedIn URL</label>
+            <input type="url" id="contact-linkedin" placeholder="https://www.linkedin.com/in/your-profile">
+          </div>
+
+          <div class="form-field">
+            <label for="contact-github">GitHub URL</label>
+            <input type="url" id="contact-github" placeholder="https://github.com/username">
+          </div>
+
+          <div class="form-field">
+            <label for="contact-website">Personal website URL</label>
+            <input type="url" id="contact-website" placeholder="https://example.com">
+          </div>
+
+          <div class="form-field">
+            <label for="contact-location">Location</label>
+            <input type="text" id="contact-location" maxlength="150" placeholder="City, Country">
+          </div>
+
+          <div class="form-actions full-width">
+            <button type="submit" id="save-contact-button" class="admin-button primary">Save contact details</button>
+            <span id="contact-message" class="inline-message" role="status"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="publication-panel">
+        <div>
+          <strong>Contact section visibility</strong>
+          <p>Publish or hide your editable contact information.</p>
+          <span id="contact-publish-status" class="publication-status">Checking status...</span>
+        </div>
+        <div>
+          <button type="button" id="toggle-contact-publish-button" class="admin-button primary">Toggle publication</button>
+          <p id="contact-publish-message" class="inline-message" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="dashboard-section" hidden>
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">DOCUMENT MANAGEMENT</span>
+          <h2>Resume manager</h2>
+          <p>Upload and manage the PDF resume available on your public portfolio.</p>
+        </div>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Upload resume PDF</h3>
+            <p>Only PDF files up to 10 MB are accepted.</p>
+          </div>
+        </div>
+
+        <div class="resume-upload-area">
+          <div class="resume-file-icon">PDF</div>
+          <div class="resume-upload-controls">
+            <label for="resume-file">Choose your resume</label>
+            <input type="file" id="resume-file" accept="application/pdf,.pdf">
+            <p class="field-help">Upload a current, professional resume in PDF format.</p>
+            <div class="form-actions">
+              <button type="button" id="upload-resume-button" class="admin-button primary">Upload resume</button>
+              <button type="button" id="remove-resume-button" class="admin-button danger-outline">Remove resume</button>
+            </div>
+            <p id="resume-message" class="inline-message" role="status"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Current resume</h3>
+            <p>Preview the file currently stored in your portfolio.</p>
+          </div>
+        </div>
+        <div id="admin-resume-empty" class="empty-state">No resume has been uploaded yet.</div>
+        <div id="admin-resume-details" hidden>
+          <p><strong>File:</strong> <span id="admin-resume-filename">—</span></p>
+          <p><strong>Uploaded:</strong> <span id="admin-resume-uploaded-at">—</span></p>
+          <div class="resume-admin-actions">
+            <a id="admin-resume-open" class="admin-button secondary" href="#" target="_blank" rel="noopener">Open PDF ↗</a>
+          </div>
+          <iframe id="admin-resume-preview" class="admin-resume-preview" title="Resume preview"></iframe>
+        </div>
+      </div>
+
+      <div class="publication-panel">
+        <div>
+          <strong>Resume visibility</strong>
+          <p>Publish or hide your resume on the public website.</p>
+          <span id="resume-publish-status" class="publication-status">Checking status...</span>
+        </div>
+        <div>
+          <button type="button" id="toggle-resume-publish-button" class="admin-button primary">Toggle publication</button>
+          <p id="resume-publish-message" class="inline-message" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="dashboard-footer">
+      <span>Portfolio Admin Dashboard</span>
+      <span>Manage your content responsibly.</span>
+    </footer>
+  </main>
+</div>
+
+<script type="module" src="../js/dashboard.js"></script>
+</body>
+</html>
